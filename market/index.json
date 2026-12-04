@@ -28,7 +28,7 @@
   },
   "plugins": [
     {
-      "name": "@local/dsh-opencode-usage",
+      "name": "dsh-usage-insight",
       "title": {
         "en": "Usage Insights for OpenCode Go",
         "zh": "用量洞察（OpenCode Go 三档额度）"
@@ -51,11 +51,11 @@
       "versions": [
         {
           "version": "3.0.0",
-          "publishTimestamp": 1796403071,
+          "publishTimestamp": 1796404089,
           "source": {
             "type": "git",
             "url": "https://github.com/KortoiseK/Usage-Insights",
-            "commit": "2ec2529d2c3266df6e88d5d5d073f7faa20bac6b"
+            "commit": "a2488c903e4d891cdccaf278f2f5ad2a525d20f8"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
         }

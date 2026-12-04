@@ -1,7 +1,6 @@
 {
   "name": "@local/dsh-opencode-usage",
   "version": "3.0.0",
-  "private": true,
   "type": "module",
   "description": "左侧栏整页面板：OpenCode Go / Go Plus / Go Teams 三档套餐的额度、全部模型可用余量（人民币）、燃尽预测与本地花费。",
   "exports": {
@@ -24,6 +23,15 @@
   ],
   "keywords": ["dsh", "deepseek-harness", "plugin", "opencode", "usage", "quota"],
   "license": "MIT",
+  "author": "KortoiseK",
+  "homepage": "https://github.com/KortoiseK/Usage-Insights",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KortoiseK/Usage-Insights.git"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {

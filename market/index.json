@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Usage Insights",
+    "zh": "用量洞察"
+  },
+  "description": {
+    "en": "Unofficial DSH plugin bundle list maintained by KortoiseK.",
+    "zh": "KortoiseK 维护的非官方 DSH 插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "usage": {
+        "title": { "en": "Usage and quota", "zh": "用量与额度" }
+      }
+    },
+    "labels": {
+      "chinese-ui": {
+        "title": { "en": "Chinese UI", "zh": "中文界面" }
+      },
+      "no-telemetry": {
+        "title": { "en": "No telemetry", "zh": "无遥测" }
+      },
+      "sidebar-page": {
+        "title": { "en": "Sidebar page", "zh": "侧栏整页" }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-opencode-usage",
+      "title": {
+        "en": "Usage Insights for OpenCode Go",
+        "zh": "用量洞察（OpenCode Go 三档额度）"
+      },
+      "description": {
+        "en": "Sidebar page that shows the Go, Go Plus and Go Teams allowance, every model's remaining balance in CNY, a burn-down forecast and local DSH spend.",
+        "zh": "左侧栏整页：显示 Go / Go Plus / Go Teams 三档额度、全部模型的可用余量（人民币）、燃尽预测与本地花费。"
+      },
+      "icon": "../icon.svg",
+      "author": "KortoiseK",
+      "homepage": "https://github.com/KortoiseK/Usage-Insights",
+      "repository": {
+        "url": "https://github.com/KortoiseK/Usage-Insights"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": ["opencode", "quota", "usage", "go", "balance", "cny"],
+        "labels": ["chinese-ui", "no-telemetry", "sidebar-page"]
+      },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "publishTimestamp": 1796403071,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/KortoiseK/Usage-Insights",
+            "commit": "2ec2529d2c3266df6e88d5d5d073f7faa20bac6b"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        }
+      ]
+    }
+  ]
+}

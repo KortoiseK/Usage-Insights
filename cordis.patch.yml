@@ -1,6 +1,6 @@
 - insert:
     - id: opencode-usage
-      name: '@local/dsh-opencode-usage'
+      name: 'dsh-usage-insight'
       config:
         plan: go
         fallbackRate: 6.66

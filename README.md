@@ -59,19 +59,29 @@ OpenCode 的额度是"按美元分配、三个窗口共享一个池"的模型：
 
 ## 安装
 
-插件是普通的 DSH bundle，按本地目录安装：
+插件是普通的 DSH bundle，可以本地目录安装，也可以从 npm 装。
 
-**方式一：插件页**
+**方式一：插件市场（推荐）**
 
-1. 把本仓库放到固定位置，例如 `%USERPROFILE%\.dsh\plugins\dsh-opencode-usage`
+DSH → **插件** → **插件市场** → 搜 `dsh-usage-insight` → 安装。
+
+**方式二：命令行（npm）**
+
+```powershell
+dsh plugin add dsh-usage-insight
+```
+
+**方式三：插件页选目录**
+
+1. 把本仓库放到固定位置，例如 `%USERPROFILE%\.dsh\plugins\dsh-usage-insight`
 2. DSH → **插件** → **添加插件** → 选择该目录
 3. 重启 DSH，左侧栏出现「用量洞察」
 
-**方式二：命令行**
+**方式四：源码克隆**
 
 ```powershell
-git clone https://github.com/KortoiseK/Usage-Insights.git "$env:USERPROFILE\.dsh\plugins\dsh-opencode-usage"
-dsh plugin add "$env:USERPROFILE\.dsh\plugins\dsh-opencode-usage"
+git clone https://github.com/KortoiseK/Usage-Insights.git "$env:USERPROFILE\.dsh\plugins\dsh-usage-insight"
+dsh plugin add "$env:USERPROFILE\.dsh\plugins\dsh-usage-insight"
 ```
 
 插件需要一份 OpenCode 的 API Key，取自环境变量 `OPENCODE_GO_API_KEY` 或 `%USERPROFILE%\.dsh\.credentials.yaml` 里的同名项：
@@ -86,7 +96,7 @@ OPENCODE_GO_API_KEY: oc_sk_xxxxxxxx
 
 ```yaml
 - id: opencode-usage
-  name: '@local/dsh-opencode-usage'
+  name: 'dsh-usage-insight'
   config:
     plan: go                 # 默认档位：go | go-plus | go-teams
     fallbackRate: 6.66       # 实时汇率取不到时使用

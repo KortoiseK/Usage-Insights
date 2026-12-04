@@ -2,6 +2,8 @@
 
 ## 3.0.0
 
+- 包名改为 `dsh-usage-insight`（原来 `@local/dsh-opencode-usage` 只能本地 link，无法发布到 npm 与插件市场）
+- 补齐市场所需清单字段：`author`、`repository`、`homepage`、`engines.dsh`，移除 `private`
 - 三档套餐（Go / Go Plus / Go Teams）合并进同一页面，顶部可切换，选择持久化到 `prefs.json`
 - 新增燃尽预测：按同档历史快照推算 `%/小时` 与预计触顶时间
 - 新增三档对比卡（额度池、窗口份额、同模型额度）

@@ -61,7 +61,7 @@
 
 ```yaml
 - id: opencode-usage
-  name: '@local/dsh-opencode-usage'
+  name: 'dsh-usage-insight'
   config:
     plan: go                 # 默认档位：go | go-plus | go-teams
     fallbackRate: 6.66       # 实时汇率取不到时使用

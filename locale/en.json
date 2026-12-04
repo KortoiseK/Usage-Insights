@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Usage insight",
+    "description": "Left-sidebar page that switches between the Go, Go Plus and Go Teams plans, showing the 5-hour, weekly and monthly allowance, every model's remaining balance in CNY with a token estimate, a burn-down forecast, a three-plan comparison, local spend split and snapshot history.",
+    "detail": "docs/DETAIL.md"
+  }
+}

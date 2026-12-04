@@ -1,0 +1,8 @@
+- insert:
+    - id: opencode-usage
+      name: '@local/dsh-opencode-usage'
+      config:
+        plan: go
+        fallbackRate: 6.66
+        liveRate: true
+        refreshMinutes: 10

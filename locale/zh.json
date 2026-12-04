@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "用量洞察",
+    "description": "左侧栏整页面板：按 Go / Go Plus / Go Teams 三档套餐显示 5 小时、本周、本月额度，逐个列出该档全部模型的可用余量（人民币）与可跑 token 估算，并给出燃尽预测、三档对比、本地花费分布与快照历史。",
+    "detail": "docs/DETAIL.md"
+  }
+}

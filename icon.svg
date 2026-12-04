@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Usage insight">
+  <defs>
+    <linearGradient id="ouRing" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#101a2b"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#22304a" stroke-width="6"/>
+  <path d="M32 12a20 20 0 0 1 18.7 12.9" fill="none" stroke="url(#ouRing)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M32 12a20 20 0 0 0-17.3 10" fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <path d="M32 22.5v10.2l7 4.2" fill="none" stroke="#e8f1ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="2.6" fill="#e8f1ff"/>
+</svg>

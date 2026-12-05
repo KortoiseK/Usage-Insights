@@ -1,5 +1,6 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-opencode-usage',
+  // 必须与 package.json 的 name 完全一致，否则客户端半不会激活
+  id: 'dsh-usage-insight',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

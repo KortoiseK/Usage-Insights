@@ -1,6 +1,6 @@
 {
   "name": "dsh-usage-insight",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "type": "module",
   "description": "左侧栏整页面板：OpenCode Go / Go Plus / Go Teams 三档套餐的额度、全部模型可用余量（人民币）、燃尽预测与本地花费。",
   "exports": {

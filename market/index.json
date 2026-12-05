@@ -50,12 +50,12 @@
       },
       "versions": [
         {
-          "version": "3.0.0",
-          "publishTimestamp": 1796404089,
+          "version": "3.0.1",
+          "publishTimestamp": 1796441400,
           "source": {
             "type": "git",
             "url": "https://github.com/KortoiseK/Usage-Insights",
-            "commit": "a2488c903e4d891cdccaf278f2f5ad2a525d20f8"
+            "commit": "d00593b22c8aa5fc10bf5dbbe784a6df5bc139ab"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
         }
